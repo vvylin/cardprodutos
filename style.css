@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -7,20 +8,32 @@
 body {
     background-color: #171717;
     font-family: Arial, sans-serif;
-    padding: 30px;
+}
+
+.pagina {
+    font-family: 'Lucida Sans';
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    gap: 30px;
 }
 
 h1 {
     color: white;
     text-align: center;
-    margin-bottom: 30px;
+    font-size: 32px;
 }
 
 .container {
     display: flex;
     justify-content: center;
+    align-items: stretch;
     gap: 25px;
     flex-wrap: wrap;
+    width: 100%;
 }
 
 .card {
@@ -28,6 +41,8 @@ h1 {
     width: 300px;
     padding: 10px;
     border-radius: 25px;
+    display: flex;
+    flex-direction: column;
 }
 
 .card img {
@@ -50,7 +65,7 @@ h1 {
 }
 
 .card button {
-    background-color: rgb(0, 0, 0);
+    background-color: black;
     color: white;
     border: none;
     width: 100%;
@@ -58,8 +73,25 @@ h1 {
     border-radius: 30px;
     font-size: 15px;
     cursor: pointer;
+    margin-top: auto;
 }
 
 .card button:hover {
     background-color: #444;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 300px;
+    }
 }
